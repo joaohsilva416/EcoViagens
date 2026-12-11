@@ -10,7 +10,7 @@ def feriados_api(year: str | None = None, url_base: str = "https://feriadosapi.c
     """
     Function to request Brazillian holidays for the FeriadosAPI
     You need to create an API Key and put it in .env
-    Year must be give as a string like: "2024" or None to return years between 2010 and 2014
+    Year must be give as a string like: "2024" or None to return all years
     """
     api_key = os.getenv("FERIADOS_API_KEY")
     try:
