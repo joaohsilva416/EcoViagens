@@ -5,12 +5,12 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-def feriados_api(year: str, url_base: str = "https://feriadosapi.com/api/v1/feriados/nacionais"):
+def feriados_api(year: str | None = None, url_base: str = "https://feriadosapi.com/api/v1/feriados/nacionais"):
 
     """
     Function to request Brazillian holidays for the FeriadosAPI
     You need to create an API Key and put it in .env
-    Year must be give as a string like: "2024"
+    Year must be give as a string like: "2024" or None to return all years since 2010
     """
     api_key = os.getenv("FERIADOS_API_KEY")
     try:
